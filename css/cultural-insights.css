@@ -11,7 +11,7 @@
       rgba(7, 7, 13, 0.55) 60%,
       rgba(7, 7, 13, 0.7) 100%
     ),
-    url("/htmlpictures/Dharmarajika_stupa_&_Monastery_Taxila.jpg");
+    url("../htmlpictures/Dharmarajika-stupa-monastery-taxila.jpg");
 }
 
 /* Culture pillars */
@@ -165,22 +165,22 @@
 .dd-bg-sufi {
   background-image:
     linear-gradient(to bottom, rgba(7, 7, 13, 0.3), rgba(7, 7, 13, 0.6)),
-    url("/htmlpictures/Qawali.jpg"); background-size: cover; background-position: center;
+    url("../htmlpictures/Qawali.jpg"); background-size: cover; background-position: center;
 }
 .dd-bg-gandhara {
   background-image:
     linear-gradient(to bottom, rgba(7, 7, 13, 0.3), rgba(7, 7, 13, 0.6)),
-    url("/htmlpictures/Taxila-Gandhara.jpg"); background-size: cover; background-position: center;
+    url("../htmlpictures/Taxila-Gandhara.jpg"); background-size: cover; background-position: center;
 }
 .dd-bg-mughal {
   background-image:
     linear-gradient(to bottom, rgba(7, 7, 13, 0.3), rgba(7, 7, 13, 0.6)),
-    url("/htmlpictures/Mughal.jpeg"); background-size: cover; background-position: center;
+    url("../htmlpictures/Mughal.jpeg"); background-size: cover; background-position: center;
 }
 .dd-bg-kalash {
   background-image:
     linear-gradient(to bottom, rgba(7, 7, 13, 0.3), rgba(7, 7, 13, 0.6)),
-    url("/htmlpictures/The-Kalesh-Valley.webp"); background-size: cover; background-position: center;
+    url("../htmlpictures/The-Kalesh-Valley.webp"); background-size: cover; background-position: center;
 }
 
 /* Festivals */

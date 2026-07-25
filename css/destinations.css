@@ -11,7 +11,7 @@
       rgba(7, 7, 13, 0.5) 50%,
       rgba(7, 7, 13, 0.65) 100%
     ),
-    url("/htmlpictures/cover-image.jpg");
+    url("../htmlpictures/cover-image.jpg");
   background-position: center top;
 }
 
@@ -210,160 +210,160 @@
 
 /* Destination card backgrounds — local images */
 .bg-taxila {
-  background-image: url("/htmlpictures/Dharmarajika_stupa_&_Monastery_Taxila.jpg");
+  background-image: url("../htmlpictures/Dharmarajika-stupa-monastery-taxila.jpg");
   background-size: cover;
   background-position: center;
 }
 .bg-lahore {
-  background-image: url("/htmlpictures/Lahore-fort.webp");
+  background-image: url("../htmlpictures/Lahore-fort.webp");
   background-size: cover;
   background-position: center;
 }
 .bg-rohtas {
-  background-image: url("/htmlpictures/rohtas-fort.jpg");
+  background-image: url("../htmlpictures/rohtas-fort.jpg");
   background-size: cover;
   background-position: center;
 }
 .bg-harappa {
-  background-image: url("/htmlpictures/Harappa.jpeg");
+  background-image: url("../htmlpictures/Harappa.jpeg");
   background-size: cover;
   background-position: center;
 }
 .bg-derawar {
-  background-image: url("/htmlpictures/Derawar-Fort.jpeg");
+  background-image: url("../htmlpictures/Derawar-Fort.jpeg");
   background-size: cover;
   background-position: center;
 }
 .bg-sirkap {
-  background-image: url("/htmlpictures/Sirkap\ the\ brain\ chamber.jpeg");
+  background-image: url("../htmlpictures/Sirkap-brain-chamber.jpeg");
   background-size: cover;
   background-position: center;
 }
 .bg-mohenjo {
   background-image:
     linear-gradient(to top, rgba(7, 7, 13, 0.3), transparent),
-    url("/htmlpictures/Mohenjo-daro.jpg");
+    url("../htmlpictures/Mohenjo-daro.jpg");
   background-size: cover;
   background-position: center;
 }
 .bg-makli {
   background-image:
     linear-gradient(to top, rgba(7, 7, 13, 0.3), transparent),
-    url("/htmlpictures/Makli-Necropolis.jpg");
+    url("../htmlpictures/Makli-Necropolis.jpg");
   background-size: cover;
   background-position: center;
 }
 .bg-thatta {
-  background-image: url("/htmlpictures/Shahjahan_mosque_thatta.jpg");
+  background-image: url("../htmlpictures/Shahjahan_mosque_thatta.jpg");
   background-size: cover;
   background-position: center;
 }
 .bg-karachi {
-  background-image: url("/htmlpictures/Karachi-Heritage.jpeg");
+  background-image: url("../htmlpictures/Karachi-Heritage.jpeg");
   background-size: cover;
   background-position: center;
 }
 .bg-ranikot {
-  background-image: url("/htmlpictures/Ranikot-Fort.jpeg");
+  background-image: url("../htmlpictures/Ranikot-Fort.jpeg");
   background-size: cover;
   background-position: center;
 }
 .bg-kotdiji {
-  background-image: url("/htmlpictures/kot-diji.jpg");
+  background-image: url("../htmlpictures/kot-diji.jpg");
   background-size: cover;
   background-position: center;
 }
 .bg-takhtibahi {
   background-image:
     linear-gradient(to top, rgba(7, 7, 13, 0.3), transparent),
-    url("/htmlpictures/Takht-i-bahi.webp");
+    url("../htmlpictures/Takht-i-bahi.webp");
   background-size: cover;
   background-position: center;
 }
 .bg-peshawar {
-  background-image: url("/htmlpictures/Peshawar-walled-city.jpeg");
+  background-image: url("../htmlpictures/Peshawar-walled-city.jpeg");
   background-size: cover;
   background-position: center;
 }
 .bg-swat {
-  background-image: url("/htmlpictures/Swat-Valley.webp");
+  background-image: url("../htmlpictures/Swat-Valley.webp");
   background-size: cover;
   background-position: center;
 }
 .bg-chitral {
-  background-image: url("/htmlpictures/The-Kalesh-Valley.webp");
+  background-image: url("../htmlpictures/The-Kalesh-Valley.webp");
   background-size: cover;
   background-position: center;
 }
 .bg-balahisar {
-  background-image: url("/htmlpictures/Qilla-balahisar-fort.jpg");
+  background-image: url("../htmlpictures/Qilla-balahisar-fort.jpg");
   background-size: cover;
   background-position: center;
 }
 .bg-hund {
-  background-image: url("/htmlpictures/Hund-Sawabi.jpg");
+  background-image: url("../htmlpictures/Hund-Sawabi.jpg");
   background-size: cover;
   background-position: center;
 }
 .bg-mehrgarh {
-  background-image: url("/htmlpictures/Mehrgarh_ruins.jpg");
+  background-image: url("../htmlpictures/Mehrgarh_ruins.jpg");
   background-size: cover;
   background-position: center;
 }
 .bg-quetta {
-  background-image: url("/htmlpictures/Quetta-Heritage.jpg");
+  background-image: url("../htmlpictures/Quetta-Heritage.jpg");
   background-size: cover;
   background-position: center;
 }
 .bg-ziarat {
-  background-image: url("/htmlpictures/Ziarat.jpg");
+  background-image: url("../htmlpictures/Ziarat.jpg");
   background-size: cover;
   background-position: center;
 }
 .bg-gwadar {
-  background-image: url("/htmlpictures/Gwadar-town.webp");
+  background-image: url("../htmlpictures/Gwadar-town.webp");
   background-size: cover;
   background-position: center;
 }
 .bg-nindowari {
-  background-image: url("/htmlpictures/Nindowari.jpeg");
+  background-image: url("../htmlpictures/Nindowari.jpeg");
   background-size: cover;
   background-position: center;
 }
 .bg-hinglaj {
-  background-image: url("/htmlpictures/Hinglaj-Mata-Temple.jpg");
+  background-image: url("../htmlpictures/Hinglaj-Mata-Temple.jpg");
   background-size: cover;
   background-position: center;
 }
 .bg-baltit {
   background-image:
     linear-gradient(to top, rgba(7, 7, 13, 0.3), transparent),
-    url("/htmlpictures/Baltit-Fort.jpeg");
+    url("../htmlpictures/Baltit-Fort.jpeg");
   background-size: cover;
   background-position: center;
 }
 .bg-altit {
-  background-image: url("/htmlpictures/Altit-Fort.webp");
+  background-image: url("../htmlpictures/Altit-Fort.webp");
   background-size: cover;
   background-position: center;
 }
 .bg-chilas {
-  background-image: url("/htmlpictures/Chilas-rock-art.jpg");
+  background-image: url("../htmlpictures/Chilas-rock-art.jpg");
   background-size: cover;
   background-position: center;
 }
 .bg-khaplu {
-  background-image: url("/htmlpictures/Khaplu-Palace.jpeg");
+  background-image: url("../htmlpictures/Khaplu-Palace.jpeg");
   background-size: cover;
   background-position: center;
 }
 .bg-skardu {
-  background-image: url("/htmlpictures/Skardu-fort.jpg");
+  background-image: url("../htmlpictures/Skardu-fort.jpg");
   background-size: cover;
   background-position: center;
 }
 .bg-kkh {
-  background-image: url("/htmlpictures/KKH.jpeg");
+  background-image: url("../htmlpictures/KKH.jpeg");
   background-size: cover;
   background-position: center;
 }

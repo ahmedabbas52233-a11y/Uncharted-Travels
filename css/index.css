@@ -148,6 +148,7 @@
   display: inline-flex;
   gap: 60px;
   animation: ticker 30s linear infinite;
+  will-change: transform;
 }
 .ticker-item {
   font-size: 10px;
@@ -378,7 +379,7 @@
       rgba(42, 26, 10, 0.5) 0%,
       rgba(74, 44, 16, 0.6) 100%
     ),
-    url("/htmlpictures/regions/Punjab-Heritage.jpg");
+    url("../htmlpictures/regions/Punjab-Heritage.jpg");
   background-size: cover;
   background-position: center;
 }
@@ -389,7 +390,7 @@
       rgba(10, 26, 42, 0.5) 0%,
       rgba(16, 48, 80, 0.6) 100%
     ),
-    url("/htmlpictures/regions/Sindh-Heritage.jpeg");
+    url("../htmlpictures/regions/Sindh-Heritage.jpeg");
   background-size: cover;
   background-position: center;
 }
@@ -400,7 +401,7 @@
       rgba(10, 26, 10, 0.5) 0%,
       rgba(16, 40, 16, 0.6) 100%
     ),
-    url("/htmlpictures/regions/KPK-Heritage.jpeg");
+    url("../htmlpictures/regions/KPK-Heritage.jpeg");
   background-size: cover;
   background-position: center;
 }
@@ -411,7 +412,7 @@
       rgba(26, 10, 10, 0.5) 0%,
       rgba(58, 16, 16, 0.6) 100%
     ),
-    url("/htmlpictures/regions/Balochistan-Heritage.jpeg");
+    url("../htmlpictures/regions/Balochistan-Heritage.jpeg");
   background-size: cover;
   background-position: center;
 }
@@ -422,7 +423,7 @@
       rgba(8, 10, 20, 0.5) 0%,
       rgba(20, 30, 54, 0.6) 100%
     ),
-    url("/htmlpictures/regions/Gilgit-Heritage.jpeg");
+    url("../htmlpictures/regions/Gilgit-Heritage.jpeg");
   background-size: cover;
   background-position: center;
 }
@@ -528,7 +529,7 @@
 .bg-site-lahore {
   background-image:
     linear-gradient(to top, rgba(7, 7, 13, 0.4), transparent),
-    url("../htmlpictures/Lahore-Fort.webp"); background-size: cover; background-position: center;
+    url("../htmlpictures/Lahore-fort.webp"); background-size: cover; background-position: center;
 }
 .bg-site-takht {
   background-image:

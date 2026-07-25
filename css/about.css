@@ -37,7 +37,7 @@
   inset: 0;
   background-image:
     linear-gradient(to right, rgba(18, 18, 26, 0.7) 0%, transparent 60%),
-    url("/htmlpictures/Taxila-Sirkap-Gandhara-2.jpg");
+    url("../htmlpictures/Taxila-Gandhara.jpg");
   background-size: cover;
   background-position: center;
 }
@@ -287,16 +287,16 @@
 
 /* Team photo backgrounds */
 .team-bg-1 {
-  background: linear-gradient(135deg, #1a0e06, #3a2010); background-image: url("/htmlpictures/Team-member/member-1.jpg");
+  background: linear-gradient(135deg, #1a0e06, #3a2010); background-image: url("../htmlpictures/Team-member/member-1.jpg");
 }
 .team-bg-2 {
-  background: linear-gradient(135deg, #06101a, #102030); background-image: url("/htmlpictures/Team-member/Member-2.jpg");
+  background: linear-gradient(135deg, #06101a, #102030); background-image: url("../htmlpictures/Team-member/Member-2.jpg");
 }
 .team-bg-3 {
-  background: linear-gradient(135deg, #080814, #121224); background-image: url("/htmlpictures/Team-member/Member-3.jpg");
+  background: linear-gradient(135deg, #080814, #121224); background-image: url("../htmlpictures/Team-member/Member-3.jpg");
 }
 .team-bg-4 {
-  background: linear-gradient(135deg, #070e07, #101e10); background-image: url("/htmlpictures/Team-member/Member-4.jpg");
+  background: linear-gradient(135deg, #070e07, #101e10); background-image: url("../htmlpictures/Team-member/Member-4.jpg");
 }
 
 /* ── MILESTONES ── */

@@ -101,8 +101,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const bookingForm = document.getElementById('bookingForm');
   if (bookingForm) {
     const fields = bookingForm.querySelectorAll('input, select, textarea');
-    fields.forEach(f => f.addEventListener('input', updateProgress));
-    function updateProgress() {
+
+    const updateProgress = () => {
       const filled = [...fields].filter(f => f.value && f.value.trim()).length;
       const pct = filled / fields.length;
       const s1 = document.getElementById('fp1');
@@ -111,12 +111,17 @@ document.addEventListener('DOMContentLoaded', () => {
       if (s1) s1.className = 'fp-step ' + (pct > 0 ? (pct > 0.33 ? 'done' : 'active') : '');
       if (s2) s2.className = 'fp-step ' + (pct > 0.33 ? (pct > 0.66 ? 'done' : 'active') : '');
       if (s3) s3.className = 'fp-step ' + (pct > 0.66 ? (pct >= 1 ? 'done' : 'active') : '');
-    }
+    };
+    fields.forEach(f => f.addEventListener('input', updateProgress));
+
     bookingForm.addEventListener('submit', e => {
       e.preventDefault();
-      bookingForm.style.display = 'none';
+      // preventDefault() suppresses the browser's native required-field
+      // check, so it has to be run manually before showing success.
+      if (!bookingForm.reportValidity()) return;
+      bookingForm.classList.add('u-hidden');
       const msg = document.getElementById('successMsg');
-      if (msg) msg.style.display = 'block';
+      if (msg) msg.classList.add('is-visible');
     });
   }
 
@@ -125,6 +130,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (nlForm) {
     nlForm.addEventListener('submit', e => {
       e.preventDefault();
+      // form has novalidate (so the browser won't block submit), but
+      // reportValidity() still runs the constraint checks on demand.
+      if (!nlForm.reportValidity()) return;
       nlForm.innerHTML = '<p class="nl-success">Thank you — first dispatch arrives within 24 hours.</p>';
     });
   }
@@ -153,5 +161,16 @@ document.addEventListener('DOMContentLoaded', () => {
       if (val) val.textContent = this.value;
     });
   }
+
+  /* ── PLACEHOLDER LINK GUARD ──
+     Footer social icons don't have real profile URLs yet, so their
+     href is literally "#". Left unhandled, clicking one jumps the
+     page to the top — confusing on a long page. This stops that
+     without needing a real URL for every icon. Remove once real
+     social links are added. */
+  document.addEventListener('click', e => {
+    const link = e.target.closest('a[href="#"]');
+    if (link) e.preventDefault();
+  });
 
 });

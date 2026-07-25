@@ -350,6 +350,7 @@
   height: 100%;
   border-radius: 2px;
   transition: width 1s ease;
+  width: var(--pct, 70%); /* set per-bar via inline style="--pct:XX%" */
 }
 .sf-green {
   background: linear-gradient(90deg, #2a5c45, #5db88a);
@@ -570,7 +571,3 @@
   }
 }
 
-/* Safety bar width via CSS custom property (set via style="--pct:XX%") */
-.safety-fill {
-  width: var(--pct, 70%);
-}

@@ -35,6 +35,12 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Fixed nav (--nav-h) covers the top of any #anchor target on jump —
+   this offsets every element with an id so scrolled-to headings clear it. */
+[id] {
+  scroll-margin-top: calc(var(--nav-h) + 20px);
+}
+
 /* ── BODY ── */
 body {
   font-family: var(--font-sans);
@@ -111,8 +117,7 @@ nav.transparent {
   background: transparent;
   border-bottom-color: transparent;
 }
-nav.scrolled,
-nav.always-dark {
+nav.scrolled {
   background: rgba(7, 7, 13, 0.97);
   border-bottom-color: rgba(191, 122, 53, 0.15);
 }
@@ -366,6 +371,20 @@ p + p {
   transition-delay: 0.3s;
 }
 
+/* Used by .nav-links when the mobile menu opens (see @media 768px below).
+   Defined at the top level — some Safari versions ignore @keyframes
+   declared inside a @media block. */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 /* ── FOOTER ── */
 footer {
   background: var(--void);
@@ -581,16 +600,6 @@ footer {
     text-align: center;
     border: 1px solid var(--copper) !important;
   }
-  @keyframes slideDown {
-    from {
-      opacity: 0;
-      transform: translateY(-10px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
   .footer-top {
     grid-template-columns: 1fr 1fr;
   }
@@ -654,7 +663,30 @@ footer {
   box-shadow: 0 16px 40px rgba(191, 122, 53, 0.3);
 }
 
-/* ── SAFETY BAR — percentage via custom property ── */
-.safety-fill[data-pct] {
-  width: var(--pct, 70%);
+/* ── VISIBILITY UTILITY — used by main.js instead of inline style.display ── */
+.u-hidden {
+  display: none !important;
+}
+
+/* ── REDUCED MOTION — respect the OS-level accessibility setting ── */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .ticker-inner {
+    animation: none;
+  }
+  #hamburger,
+  .footer-socials a,
+  #scrollTop,
+  .region-bg,
+  .site-img,
+  .dest-card-bg {
+    transition: none;
+  }
 }

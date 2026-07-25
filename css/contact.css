@@ -11,7 +11,7 @@
       rgba(7, 7, 13, 0.55) 60%,
       rgba(7, 7, 13, 0.7) 100%
     ),
-    url("/htmlpictures/Dharmarajika_stupa.jpg");
+    url("../htmlpictures/Dharmarajika-stupa-monastery-taxila.jpg");
 }
 
 /* ── TOUR TYPE PICKER ── */
@@ -341,7 +341,7 @@
   appearance: none;
 }
 .field select {
-  background-image: url("/htmlpictures/Qawali.jpg");
+  background-image: url("../htmlpictures/Qawali.jpg");
   background-repeat: no-repeat;
   background-position: right 4px center;
   cursor: pointer;
@@ -506,6 +506,9 @@
   display: none;
   text-align: center;
   padding: 48px 20px;
+}
+.success-message.is-visible {
+  display: block;
 }
 .success-message .sm-icon {
   font-size: 4rem;

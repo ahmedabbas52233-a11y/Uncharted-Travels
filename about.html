@@ -1,22 +1,40 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="about.html" />
     <meta
       name="description"
       content="About Uncharted Travels — Pakistan's premier heritage travel company. Our story, our team, and our mission to share Pakistan's extraordinary history."
     />
     <title>About Us — Uncharted Travels Pakistan</title>
     <link rel="icon" href="htmlpictures/favicon-32x32.png" />
+
+    <!-- Open Graph / Twitter Card -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="About Us — Uncharted Travels Pakistan" />
+    <meta property="og:description" content="Our story, our team, and our mission to share Pakistan's extraordinary history." />
+    <meta property="og:image" content="htmlpictures/Taxila-Gandhara.jpg" />
+    <meta property="og:url" content="about.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="About Us — Uncharted Travels Pakistan" />
+    <meta name="twitter:description" content="Our story, our team, and our mission." />
+    <meta name="twitter:image" content="htmlpictures/Taxila-Gandhara.jpg" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Outfit:wght@200;300;400;500;600&display=swap"
       rel="stylesheet"
     />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
     />
     <link rel="stylesheet" href="css/shared.css" />
     <link rel="stylesheet" href="css/about.css" />
@@ -51,6 +69,7 @@
       </button>
     </nav>
 
+    <main id="main-content">
     <!-- ABOUT HERO — split layout, NO .page-hero, padding-top via CSS -->
     <div class="about-hero">
       <div class="hero-left">
@@ -91,7 +110,6 @@
       </div>
     </div>
 
-    <main id="main-content">
       <!-- ORIGIN STORY -->
       <section class="origin">
         <div class="reveal">
@@ -417,6 +435,8 @@
             <img
               src="htmlpictures/Buddha-niche-carving.jpg"
               alt="Taxila Museum artifacts — Gandhara Buddhist sculpture collection"
+              loading="lazy"
+              decoding="async"
             />
           </div>
           <div class="pv-card">
@@ -553,7 +573,8 @@
               >
             </li>
             <li>
-              <a href="#"
+              <a href="https://www.google.com/maps/search/?api=1&query=Islamabad,+Pakistan"
+                target="_blank" rel="noopener noreferrer"
                 ><i
                   class="fas fa-map-marker-alt icon-sm"
                   aria-hidden="true"
