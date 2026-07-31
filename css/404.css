@@ -1,0 +1,72 @@
+/* ══════════════════════════════════════
+   404 PAGE
+══════════════════════════════════════ */
+
+.error-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(var(--nav-h) + 40px) 6% 80px;
+  text-align: center;
+}
+.error-inner {
+  max-width: 560px;
+}
+.error-code {
+  font-family: var(--font-serif);
+  font-size: clamp(6rem, 16vw, 11rem);
+  font-weight: 300;
+  line-height: 1;
+  color: rgba(191, 122, 53, 0.18);
+  margin-bottom: 8px;
+}
+.error-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 300;
+  color: var(--cream);
+  margin-bottom: 20px;
+}
+.error-title em {
+  font-style: italic;
+  color: var(--gold);
+}
+.error-desc {
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--mist);
+  line-height: 1.9;
+  margin-bottom: 40px;
+}
+.error-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 56px;
+}
+.error-links {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  border-top: 1px solid rgba(191, 122, 53, 0.15);
+  padding-top: 32px;
+}
+.error-links a {
+  color: var(--copper);
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  transition: color 0.3s;
+}
+.error-links a:hover {
+  color: var(--gold);
+}
+.error-links span {
+  color: rgba(191, 122, 53, 0.2);
+  align-self: center;
+}

@@ -1,8 +1,11 @@
 <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="index.html" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="index.html" />
     <meta
@@ -26,11 +29,16 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Outfit:wght@200;300;400;500;600&display=swap"
     rel="stylesheet"
     />
     <link
       rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
       integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
       crossorigin="anonymous"
@@ -608,7 +616,9 @@
           </p>
         </div>
         <div class="reveal reveal-delay-1">
-          <form class="newsletter-form" novalidate>
+          <!-- Same as the booking form — swap in a real Formspree
+               endpoint and this starts actually sending. -->
+          <form class="newsletter-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
             <div class="nl-row">
               <div>
                 <label for="nl-fname" class="sr-only">First Name</label
@@ -762,6 +772,8 @@
               >
             </li>
             <li>
+              <a href="https://www.google.com/maps/search/?api=1&query=Islamabad,+Pakistan"
+                target="_blank" rel="noopener noreferrer"
               <a href="https://www.google.com/maps/search/?api=1&query=Islamabad,+Pakistan"
                 target="_blank" rel="noopener noreferrer"
                 ><i

@@ -1,0 +1,32 @@
+{
+  "name": "Uncharted Travels — Pakistan Heritage & Land Travel",
+  "short_name": "Uncharted Travels",
+  "description": "Pakistan's heritage travel guide — explore 5,000 years of history across five regions.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#07070D",
+  "theme_color": "#BF7A35",
+  "icons": [
+    {
+      "src": "htmlpictures/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "htmlpictures/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "htmlpictures/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "htmlpictures/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

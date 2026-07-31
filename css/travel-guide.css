@@ -352,6 +352,26 @@
   transition: width 1s ease;
   width: var(--pct, 70%); /* set per-bar via inline style="--pct:XX%" */
 }
+/* Width per bar — set via class instead of an inline style="--pct:.."
+   so nothing in the HTML needs a style attribute at all. */
+.pct-55 {
+  width: 55%;
+}
+.pct-65 {
+  width: 65%;
+}
+.pct-75 {
+  width: 75%;
+}
+.pct-82 {
+  width: 82%;
+}
+.pct-85 {
+  width: 85%;
+}
+.pct-88 {
+  width: 88%;
+}
 .sf-green {
   background: linear-gradient(90deg, #2a5c45, #5db88a);
 }

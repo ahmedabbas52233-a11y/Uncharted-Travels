@@ -103,6 +103,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const fields = bookingForm.querySelectorAll('input, select, textarea');
 
     const updateProgress = () => {
+
+    const updateProgress = () => {
       const filled = [...fields].filter(f => f.value && f.value.trim()).length;
       const pct = filled / fields.length;
       const s1 = document.getElementById('fp1');
@@ -111,6 +113,9 @@ document.addEventListener('DOMContentLoaded', () => {
       if (s1) s1.className = 'fp-step ' + (pct > 0 ? (pct > 0.33 ? 'done' : 'active') : '');
       if (s2) s2.className = 'fp-step ' + (pct > 0.33 ? (pct > 0.66 ? 'done' : 'active') : '');
       if (s3) s3.className = 'fp-step ' + (pct > 0.66 ? (pct >= 1 ? 'done' : 'active') : '');
+    };
+    fields.forEach(f => f.addEventListener('input', updateProgress));
+
     };
     fields.forEach(f => f.addEventListener('input', updateProgress));
 
@@ -161,6 +166,17 @@ document.addEventListener('DOMContentLoaded', () => {
       if (val) val.textContent = this.value;
     });
   }
+
+  /* ── PLACEHOLDER LINK GUARD ──
+     Footer social icons don't have real profile URLs yet, so their
+     href is literally "#". Left unhandled, clicking one jumps the
+     page to the top — confusing on a long page. This stops that
+     without needing a real URL for every icon. Remove once real
+     social links are added. */
+  document.addEventListener('click', e => {
+    const link = e.target.closest('a[href="#"]');
+    if (link) e.preventDefault();
+  });
 
   /* ── PLACEHOLDER LINK GUARD ──
      Footer social icons don't have real profile URLs yet, so their

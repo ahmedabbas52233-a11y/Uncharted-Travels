@@ -226,11 +226,17 @@
   inset: 0;
   background-size: cover;
   background-position: center top;
+  background-repeat: no-repeat;
   transition: transform 0.6s ease;
 }
 .team-card:hover .team-photo-bg {
   transform: scale(1.04);
 }
+/* Avatar-initial fallback — not currently used since all 4 team members
+   have real photos, but kept for any future member added without one.
+   To use: add <div class="team-photo-initial" aria-hidden="true">X</div>
+   inside .team-photo, after .team-photo-bg, and don't set a background
+   image on that card's .team-bg-N class. */
 .team-photo-initial {
   position: absolute;
   top: 50%;
@@ -287,6 +293,7 @@
 
 /* Team photo backgrounds */
 .team-bg-1 {
+<<<<<<< Updated upstream
   background: linear-gradient(135deg, #1a0e06, #3a2010); background-image: url("../htmlpictures/Team-member/member-1.jpg");
 }
 .team-bg-2 {
@@ -297,6 +304,18 @@
 }
 .team-bg-4 {
   background: linear-gradient(135deg, #070e07, #101e10); background-image: url("../htmlpictures/Team-member/Member-4.jpg");
+=======
+  background-image: url("../htmlpictures/Team-member/member-1.jpg");
+}
+.team-bg-2 {
+  background-image: url("../htmlpictures/Team-member/Member-2.jpg");
+}
+.team-bg-3 {
+  background-image: url("../htmlpictures/Team-member/Member-3.jpg");
+}
+.team-bg-4 {
+  background-image: url("../htmlpictures/Team-member/Member-4.jpg");
+>>>>>>> Stashed changes
 }
 
 /* ── MILESTONES ── */

@@ -9,6 +9,7 @@
   position: relative;
   display: flex;
   align-items: center;
+  padding-top: var(--nav-h);
   overflow: hidden;
 }
 .hero-bg {

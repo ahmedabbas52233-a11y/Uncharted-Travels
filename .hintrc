@@ -1,0 +1,11 @@
+{
+  "hints": {
+    "compat-api/html": ["warning", {
+      "ignore": ["meta[name=theme-color]"]
+    }],
+    "compat-api/css": ["warning", {
+      "ignore": ["min-height"]
+    }]
+  },
+  "browserslist": ["> 0.5%", "last 2 versions", "not dead"]
+}
