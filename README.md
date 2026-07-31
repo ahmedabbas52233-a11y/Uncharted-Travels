@@ -2,7 +2,7 @@
 
 > Pakistan's definitive heritage travel guide. Explore 5,000 years of history across five regions — Punjab, Sindh, KPK, Balochistan, and Gilgit-Baltistan.
 
-**Live demo:** _not deployed yet — see [Deployment](#-deployment) below, takes about two minutes on Netlify_
+**Live demo:**[Deployment](https://uncharted-travels.vercel.app/)
 
 ---
 
