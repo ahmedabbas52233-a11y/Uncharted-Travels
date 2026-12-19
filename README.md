@@ -268,4 +268,4 @@ MIT: see [LICENSE](LICENSE).
 ## 👤 Author
 
 **Ahmad Abbas Hussain**
-[GitHub](https://github.com/ahmedabbas52233-a11y) · [LinkedIn](https://www.linkedin.com/in/ahmad-abbas-h-7000151a3)
+[GitHub](https://github.com/ahmedabbas52233-a11y) · [LinkedIn](https://www.linkedin.com/in/ahmadabbashussain)
