@@ -352,7 +352,7 @@
   transition: width 1s ease;
   width: var(--pct, 70%); /* set per-bar via inline style="--pct:XX%" */
 }
-/* Width per bar — set via class instead of an inline style="--pct:.."
+/* Width per bar, set via class instead of an inline style="--pct:.."
    so nothing in the HTML needs a style attribute at all. */
 .pct-55 {
   width: 55%;

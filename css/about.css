@@ -1,8 +1,8 @@
 /* ══════════════════════════════════════
-   ABOUT PAGE — page-specific styles
+   ABOUT PAGE: page-specific styles
 ══════════════════════════════════════ */
 
-/* ── ABOUT HERO (split layout — no .page-hero) ── */
+/* ── ABOUT HERO (split layout: no .page-hero) ── */
 .about-hero {
   min-height: 100vh;
   display: grid;
@@ -232,7 +232,7 @@
 .team-card:hover .team-photo-bg {
   transform: scale(1.04);
 }
-/* Avatar-initial fallback — not currently used since all 4 team members
+/* Avatar-initial fallback, not currently used since all 4 team members
    have real photos, but kept for any future member added without one.
    To use: add <div class="team-photo-initial" aria-hidden="true">X</div>
    inside .team-photo, after .team-photo-bg, and don't set a background
@@ -625,7 +625,7 @@
   margin: 0 auto 48px;
   line-height: 1.8;
 }
-/* .cta-actions defined globally in shared.css — centre-align override: */
+/* .cta-actions defined globally in shared.css: centre-align override: */
 .about-cta .cta-actions {
   justify-content: center;
 }

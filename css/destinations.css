@@ -208,7 +208,7 @@
   background: rgba(212, 168, 67, 0.9) !important;
 }
 
-/* Destination card backgrounds — local images */
+/* Destination card backgrounds, local images */
 .bg-taxila {
   background-image: url("../htmlpictures/Dharmarajika-stupa-monastery-taxila.jpg");
   background-size: cover;

@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════
-   UNCHARTED TRAVELS — SHARED STYLES
+   UNCHARTED TRAVELS: SHARED STYLES
    Design tokens · Reset · Body · Nav · Footer ·
    Utilities · Scroll-to-top · Hamburger · Accessibility
 ═══════════════════════════════════════════════════════ */
@@ -35,7 +35,7 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Fixed nav (--nav-h) covers the top of any #anchor target on jump —
+/* Fixed nav (--nav-h) covers the top of any #anchor target on jump,
    this offsets every element with an id so scrolled-to headings clear it. */
 [id] {
   scroll-margin-top: calc(var(--nav-h) + 20px);
@@ -186,7 +186,7 @@ nav.scrolled {
   color: var(--void);
 }
 /* .btn-nav's color: copper otherwise silently wins over .active's
-   color: gold (later in the cascade, same specificity) — this makes
+   color: gold (later in the cascade, same specificity), this makes
    the current-page state visible even on the CTA button, e.g. on
    contact.html where "Book Now" is both the CTA and the active link. */
 .nav-links li a.btn-nav.active {
@@ -343,7 +343,7 @@ nav.scrolled {
   flex-wrap: wrap;
 }
 
-/* Global paragraph rhythm — consecutive <p> tags get breathing room */
+/* Global paragraph rhythm, consecutive <p> tags get breathing room */
 p + p {
   margin-top: 16px;
 }
@@ -380,7 +380,7 @@ p + p {
 }
 
 /* Used by .nav-links when the mobile menu opens (see @media 768px below).
-   Defined at the top level — some Safari versions ignore @keyframes
+   Defined at the top level, some Safari versions ignore @keyframes
    declared inside a @media block. */
 @keyframes slideDown {
   from {
@@ -570,8 +570,8 @@ footer {
 
 /* ── MOBILE NAV ── */
 /* The full desktop nav (logo + brand text + 7 links + CTA button) needs
-   roughly 1250-1300px of clear width. Below that — which includes the
-   most common laptop resolution, 1366x768, and any tablet landscape —
+   roughly 1250-1300px of clear width. Below that, which includes the
+   most common laptop resolution, 1366x768, and any tablet landscape,
    links start overlapping or get pushed off-screen. Switching to the
    hamburger menu here instead of at 768px fixes that. */
 @media (max-width: 1100px) {
@@ -681,12 +681,12 @@ footer {
   box-shadow: 0 16px 40px rgba(191, 122, 53, 0.3);
 }
 
-/* ── VISIBILITY UTILITY — used by main.js instead of inline style.display ── */
+/* ── VISIBILITY UTILITY: used by main.js instead of inline style.display ── */
 .u-hidden {
   display: none !important;
 }
 
-/* ── REDUCED MOTION — respect the OS-level accessibility setting ── */
+/* ── REDUCED MOTION: respect the OS-level accessibility setting ── */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
