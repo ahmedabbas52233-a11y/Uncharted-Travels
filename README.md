@@ -65,11 +65,11 @@ Then open http://localhost:8000. Opening `index.html` straight from the folder a
 - Sections fade in with `IntersectionObserver`.
 - A back-to-top button appears after 400px.
 - FAQ accordion, tour type picker and group size slider on the contact page.
-- The booking and newsletter forms check required fields, then send a `fetch()` POST to the form's `action` URL. If that fails, they show a demo success message.
+- The booking and newsletter forms check required fields, then send a `fetch()` POST to Formspree. If that fails, they show a demo success message.
 
 ## Forms
 
-The forms point at a placeholder Formspree address (`https://formspree.io/f/YOUR_FORM_ID`), so right now every submission ends in the demo message and nothing is sent. To make them work, create a free form on [Formspree](https://formspree.io) and put its URL in the `action` of the forms in `contact.html` and `index.html`. No other code needs to change.
+The booking form on `contact.html` and the newsletter signup on `index.html` both send to one [Formspree](https://formspree.io) form (`https://formspree.io/f/xkjbenpg`), which emails each submission to me. If the request fails, the page shows a demo success message instead. To use your own Formspree form, change the `action` of both forms.
 
 ## SEO and link previews
 
