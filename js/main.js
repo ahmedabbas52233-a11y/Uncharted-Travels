@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════
-   UNCHARTED TRAVELS — main.js
+   UNCHARTED TRAVELS: main.js
    Nav scroll · Hamburger · Scroll-reveal · Scroll-to-top
 ═══════════════════════════════════════════════════════ */
 document.addEventListener('DOMContentLoaded', () => {
@@ -138,7 +138,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // form has novalidate (so the browser won't block submit), but
       // reportValidity() still runs the constraint checks on demand.
       if (!nlForm.reportValidity()) return;
-      nlForm.innerHTML = '<p class="nl-success">Thank you — first dispatch arrives within 24 hours.</p>';
+      nlForm.innerHTML = '<p class="nl-success">Thank you. Your first dispatch arrives within 24 hours.</p>';
     });
   }
 
@@ -170,7 +170,7 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ── PLACEHOLDER LINK GUARD ──
      Footer social icons don't have real profile URLs yet, so their
      href is literally "#". Left unhandled, clicking one jumps the
-     page to the top — confusing on a long page. This stops that
+     page to the top, confusing on a long page. This stops that
      without needing a real URL for every icon. Remove once real
      social links are added. */
   document.addEventListener('click', e => {
@@ -181,7 +181,7 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ── PLACEHOLDER LINK GUARD ──
      Footer social icons don't have real profile URLs yet, so their
      href is literally "#". Left unhandled, clicking one jumps the
-     page to the top — confusing on a long page. This stops that
+     page to the top, confusing on a long page. This stops that
      without needing a real URL for every icon. Remove once real
      social links are added. */
   document.addEventListener('click', e => {
